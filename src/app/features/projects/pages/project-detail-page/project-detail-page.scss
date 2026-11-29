@@ -812,48 +812,32 @@ svg.decoration {
 // =========================
 
 .project-detail__whatsapp {
-  width: 100%;
-  min-height: 54px;
+  width: min(100%, 400px);
+  min-height: 0;
 
-  padding: 0.9rem 1.25rem;
+  margin-inline: auto;
+  padding: 0;
 
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.6rem;
+  display: block;
 
-  color: var(--color-text-light);
-  background-color: var(--color-whatsapp);
-
-  border-radius: var(--radius-pill);
-
-  font-size: 0.95rem;
-  font-weight: 800;
-  text-align: center;
-  text-decoration: none;
-
-  transition:
-    transform var(--transition-fast),
-    box-shadow var(--transition-fast),
-    background-color var(--transition-fast);
-}
-
-.project-detail__whatsapp span {
-  font-size: 1.35rem;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
 
   transition: transform var(--transition-fast);
 }
 
-.project-detail__whatsapp:hover {
-  background-color: #06a95d;
+.project-detail__whatsapp img {
+  width: 100%;
+  height: auto;
 
-  transform: translateY(-2px);
-
-  box-shadow: 0 8px 20px rgb(8 184 102 / 22%);
+  display: block;
+  object-fit: contain;
 }
 
-.project-detail__whatsapp:hover span {
-  transform: translateX(4px);
+.project-detail__whatsapp:hover {
+  transform: translateY(-2px) scale(1.03);
 }
 
 // ACCESIBILIDAD
@@ -1099,7 +1083,7 @@ svg.decoration {
   }
 
   .project-detail__whatsapp {
-    font-size: 0.85rem;
+    width: min(100%, 280px);
   }
 
   .project-detail__not-found {
