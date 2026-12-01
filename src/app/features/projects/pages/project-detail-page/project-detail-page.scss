@@ -950,7 +950,87 @@ svg.decoration {
 
 @media (max-width: 700px) {
   .project-detail__decorations {
-    display: none;
+    display: block;
+    opacity: 0.9;
+  }
+
+  .decoration--heart {
+    top: 26%;
+    left: 4%;
+    width: 28px;
+  }
+
+  .decoration--sparkle {
+    top: 25%;
+    right: 5%;
+    width: 26px;
+  }
+
+  .decoration--star {
+    bottom: 5%;
+    right: 8%;
+    width: 22px;
+  }
+
+  .decoration--heart-small {
+    bottom: 5%;
+    left: 7%;
+    right: auto;
+    width: 20px;
+  }
+
+  .decoration--sparkles {
+    top: 18%;
+    left: 22%;
+    width: 20px;
+  }
+
+  .decoration--flower {
+    display: block;
+    bottom: 5%;
+    left: 25%;
+    width: 24px;
+  }
+
+  .decoration--circle {
+    display: block;
+    top: 19%;
+    right: 23%;
+    width: 10px;
+  }
+
+  .decoration--party {
+    display: block;
+    top: 38%;
+    right: 2%;
+    width: 22px;
+  }
+
+  .decoration--wand {
+    display: block;
+    top: 38%;
+    left: 2%;
+    width: 22px;
+  }
+
+  .decoration--dot {
+    bottom: 17%;
+    left: 4%;
+  }
+
+  .decoration--dot-small {
+    top: 18%;
+    right: 12%;
+  }
+
+  .decoration--dot-extra {
+    top: 21%;
+    left: 12%;
+  }
+
+  .decoration--dot-extra-small {
+    bottom: 17%;
+    right: 4%;
   }
 
   .project-detail__title h1::after {
