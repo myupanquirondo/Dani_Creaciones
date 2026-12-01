@@ -248,3 +248,78 @@
     width: 220px;
   }
 }
+
+// HEADER FLOTANTE EN DISPOSITIVOS MÓVILES
+
+@media (max-width: 900px) {
+  .header {
+    transition:
+      background-color 0.3s ease,
+      border-color 0.3s ease;
+  }
+
+  .header__container {
+    transition:
+      width 0.3s ease,
+      min-height 0.3s ease,
+      background-color 0.3s ease,
+      border-radius 0.3s ease,
+      box-shadow 0.3s ease,
+      padding 0.3s ease,
+      transform 0.3s ease;
+  }
+
+  .header__logo {
+    transition: width 0.3s ease;
+  }
+
+  .header--scrolled {
+    background-color: transparent;
+    border-bottom-color: transparent;
+    pointer-events: none;
+  }
+
+  .header--scrolled .header__container {
+    width: calc(100% - 1.5rem);
+    min-height: 56px;
+
+    padding: 0.25rem 0.85rem;
+
+    background-color: #fff4f8;
+
+    border: 1px solid #f0cfe0;
+    border-radius: 50px;
+
+    box-shadow: 0 4px 15px rgb(0 0 0 / 8%);
+
+    transform: translateY(8px);
+
+    pointer-events: auto;
+  }
+
+  .header--scrolled .header__logo {
+    width: 170px;
+  }
+
+  .header--scrolled .header__menu-toggle {
+    background-color: transparent;
+    border-radius: 50%;
+  }
+
+  .header--scrolled .header__navigation {
+    top: calc(100% + 0.65rem);
+
+    border: 1px solid #f0cfe0;
+    border-radius: 1rem;
+
+    box-shadow: var(--shadow-md);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .header,
+  .header__container,
+  .header__logo {
+    transition: none;
+  }
+}
