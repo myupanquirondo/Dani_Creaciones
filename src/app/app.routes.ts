@@ -44,6 +44,13 @@ export const routes: Routes = [
           ).then((m) => m.HowToOrderPage),
       },
       {
+        path: 'politica-de-privacidad',
+        loadComponent: () =>
+          import(
+            './features/legal/pages/privacy-policy-page/privacy-policy-page'
+          ).then((m) => m.PrivacyPolicyPage),
+      },
+      {
         path: '**',
         loadComponent: () =>
           import(
