@@ -1074,6 +1074,14 @@ svg.decoration {
     font-size: clamp(1.85rem, 7vw, 2.75rem);
   }
 
+  .project-detail__title h1 {
+    font-size: clamp(1.85rem, 7vw, 2.75rem);
+  }
+
+  .project-detail__title h1.project-detail__title--compact {
+    font-size: clamp(1.4rem, 5.8vw, 2.4rem);
+  }
+
   .project-detail__title-decoration {
     width: 28px;
   }
