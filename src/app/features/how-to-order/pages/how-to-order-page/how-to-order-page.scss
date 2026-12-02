@@ -17,6 +17,8 @@
     calc(100% - (var(--container-padding) * 2)),
     var(--container-max-width)
   );
+
+  height: 410px;
   min-height: 350px;
   margin-inline: auto;
 
