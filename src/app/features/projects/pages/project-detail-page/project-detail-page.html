@@ -133,7 +133,12 @@
             aria-hidden="true"
           />
 
-          <h1>
+          <h1
+            [class.project-detail__title--compact]="
+              currentProject.title === 'Álbum de las células' ||
+              currentProject.title === 'El núcleo del sujeto'
+            "
+          >
             {{ currentProject.title }}
             <span aria-hidden="true">♡</span>
           </h1>
