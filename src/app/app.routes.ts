@@ -44,6 +44,13 @@ export const routes: Routes = [
           ).then((m) => m.HowToOrderPage),
       },
       {
+        path: 'terminos-y-condiciones',
+        loadComponent: () =>
+          import(
+            './features/legal/pages/terms-and-conditions-page/terms-and-conditions-page'
+          ).then((m) => m.TermsAndConditionsPage),
+      },
+      {
         path: 'politica-de-privacidad',
         loadComponent: () =>
           import(
