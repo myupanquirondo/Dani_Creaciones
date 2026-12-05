@@ -17,9 +17,5 @@ export class LegalNavigation {
       label: 'Política de privacidad',
       route: '/politica-de-privacidad',
     },
-    {
-      label: 'Libro de Reclamaciones',
-      route: '/libro-de-reclamaciones',
-    },
   ];
 }
