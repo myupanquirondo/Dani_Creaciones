@@ -40,6 +40,9 @@ export class FeaturedProjects implements AfterViewInit, OnDestroy {
   private scrollTimeout?: ReturnType<typeof setTimeout>;
   private autoplayTimeout?: ReturnType<typeof setTimeout>;
 
+  private initialAnimationFrameId?: number;
+  private adjustmentAnimationFrameId?: number;
+
   private currentIndex = 0;
   private isAdjusting = false;
 
@@ -50,7 +53,9 @@ export class FeaturedProjects implements AfterViewInit, OnDestroy {
 
     this.currentIndex = count;
 
-    requestAnimationFrame(() => {
+    this.initialAnimationFrameId = requestAnimationFrame(() => {
+      this.initialAnimationFrameId = undefined;
+
       this.goToIndex(this.currentIndex, false);
       this.startAutoplay();
     });
@@ -61,6 +66,14 @@ export class FeaturedProjects implements AfterViewInit, OnDestroy {
 
     clearTimeout(this.scrollTimeout);
     clearTimeout(this.autoplayTimeout);
+
+    if (this.initialAnimationFrameId !== undefined) {
+      cancelAnimationFrame(this.initialAnimationFrameId);
+    }
+
+    if (this.adjustmentAnimationFrameId !== undefined) {
+      cancelAnimationFrame(this.adjustmentAnimationFrameId);
+    }
   }
 
   private getStep(): number {
@@ -135,7 +148,8 @@ export class FeaturedProjects implements AfterViewInit, OnDestroy {
       this.currentIndex = normalizedIndex;
       this.goToIndex(normalizedIndex, false);
 
-      requestAnimationFrame(() => {
+      this.adjustmentAnimationFrameId = requestAnimationFrame(() => {
+        this.adjustmentAnimationFrameId = undefined;
         this.isAdjusting = false;
       });
     } else {
@@ -155,7 +169,7 @@ export class FeaturedProjects implements AfterViewInit, OnDestroy {
   }
 
   private stopAutoplay(): void {
-    if (this.intervalId) {
+    if (this.intervalId !== undefined) {
       clearInterval(this.intervalId);
       this.intervalId = undefined;
     }
