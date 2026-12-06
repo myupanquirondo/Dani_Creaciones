@@ -50,6 +50,14 @@ describe('App routes', () => {
       selector: 'app-projects-page',
     },
     {
+      url: '/proyectos/nucleo-del-sujeto',
+      selector: 'app-project-detail-page',
+    },
+    {
+      url: '/proyectos/proyecto-inexistente',
+      selector: 'app-project-detail-page',
+    },
+    {
       url: '/categorias',
       selector: 'app-categories-page',
     },
