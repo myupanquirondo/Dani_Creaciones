@@ -1,4 +1,4 @@
-import { Component, computed, inject, signal } from '@angular/core';
+import { Component, computed, inject, linkedSignal } from '@angular/core';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { map } from 'rxjs';
@@ -22,7 +22,10 @@ export class ProjectDetailPage {
     { initialValue: null }
   );
 
-  readonly currentImageIndex = signal(0);
+  readonly currentImageIndex = linkedSignal({
+    source: this.slug,
+    computation: () => 0,
+  });
 
   readonly project = computed(() => {
     const slug = this.slug();
@@ -73,6 +76,17 @@ export class ProjectDetailPage {
   }
 
   selectImage(index: number): void {
+    const project = this.project();
+
+    if (
+      !project ||
+      !Number.isInteger(index) ||
+      index < 0 ||
+      index >= project.images.length
+    ) {
+      return;
+    }
+
     this.currentImageIndex.set(index);
   }
 
