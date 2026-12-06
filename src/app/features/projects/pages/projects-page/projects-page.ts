@@ -1,4 +1,4 @@
-import { Component, computed, inject, signal } from '@angular/core';
+import { Component, computed, inject, linkedSignal, signal } from '@angular/core';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { map } from 'rxjs';
@@ -26,9 +26,6 @@ export class ProjectsPage {
   // Máximo de proyectos mostrados por página
   readonly projectsPerPage = 16;
 
-  // Página actual
-  readonly currentPage = signal(1);
-
   private readonly categoryFromUrl = toSignal(
     this.route.queryParamMap.pipe(
       map((params) => params.get('categoria'))
@@ -53,6 +50,12 @@ export class ProjectsPage {
     );
 
     return category?.name ?? 'Todos';
+  });
+
+  // Página actual: se reinicia al cambiar de categoría
+  readonly currentPage = linkedSignal({
+    source: this.selectedCategory,
+    computation: () => 1,
   });
 
   // Proyectos filtrados por categoría
@@ -114,7 +117,11 @@ export class ProjectsPage {
   }
 
   goToPage(page: number): void {
-    if (page < 1 || page > this.totalPages()) {
+    if (
+      !Number.isInteger(page) ||
+      page < 1 ||
+      page > this.totalPages()
+    ) {
       return;
     }
 
