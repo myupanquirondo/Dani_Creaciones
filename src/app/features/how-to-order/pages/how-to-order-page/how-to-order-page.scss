@@ -779,14 +779,7 @@
   }
 
   .order-steps-heading__decoration {
-    width: 40px;
-    height: auto;
-    flex: 0 0 40px;
-  }
-
-  .order-steps-heading__decoration:first-child,
-  .order-steps-heading__decoration:last-child {
-    transform: none;
+    display: none;
   }
 
   .how-to-order-page__steps,
