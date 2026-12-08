@@ -768,15 +768,25 @@
 
   .order-steps-heading {
     padding: 2rem 1rem 1.5rem;
+    gap: 0.5rem;
+  }
 
-    h2 {
-      gap: 0.4rem;
-      font-size: 1.5rem;
-    }
+  .order-steps-heading app-section-title {
+    flex: 1 1 0;
+    min-width: 0;
 
-    p {
-      font-size: 0.8rem;
-    }
+    --section-title-padding-top: 0;
+  }
+
+  .order-steps-heading__decoration {
+    width: 40px;
+    height: auto;
+    flex: 0 0 40px;
+  }
+
+  .order-steps-heading__decoration:first-child,
+  .order-steps-heading__decoration:last-child {
+    transform: none;
   }
 
   .how-to-order-page__steps,
