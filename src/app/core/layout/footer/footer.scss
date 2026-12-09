@@ -177,6 +177,13 @@
   }
 }
 
+@media (min-width: 601px) and (max-width: 850px) {
+  .footer__navigation,
+  .footer__information {
+    padding-left: 7.5rem;
+  }
+}
+
 @media (max-width: 520px) {
   .footer__container {
     width: calc(100% - 2rem);
