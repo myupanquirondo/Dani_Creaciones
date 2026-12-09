@@ -1,4 +1,3 @@
-
 .hero {
   overflow: hidden;
   background-color: var(--color-background-pink);
@@ -218,10 +217,48 @@
     width: 100%;
     max-width: 680px;
     margin-inline: auto;
+    justify-content: center;
   }
 
   .hero__benefits {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 601px) and (max-width: 850px) {
+  .hero__content {
+    width: 100%;
+    margin-inline: auto;
+    transform: none;
+    text-align: center;
+  }
+
+  .hero__categories {
+    margin-inline: auto;
+  }
+
+  .hero__title {
+    margin-inline: auto;
+  }
+
+  .hero__description {
+    margin-inline: auto;
+  }
+
+  .hero__actions {
+    position: relative;
+    justify-content: center;
+  }
+
+  .hero__plane {
+    position: absolute;
+    left: calc(50% + 175px);
+    margin-left: 0;
+  }
+
+  .hero__benefit {
+    justify-content: center;
+    text-align: left;
   }
 }
 
