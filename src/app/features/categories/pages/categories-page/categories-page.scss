@@ -280,11 +280,32 @@
   .categories-page__grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+
+  .categories-page__heading {
+    width: calc(100% - 3rem);
+    margin-inline: auto;
+    gap: 0.5rem;
+  }
+
+  .categories-page__heading app-section-title {
+    flex: 0 1 400px;
+  }
+
+  .categories-page__decoration {
+    width: 80px;
+    flex: 0 0 80px;
+  }
+
+  .categories-page__decoration:first-child,
+  .categories-page__decoration:last-child {
+    transform: translateY(-15px);
+  }
+
 }
 
-// RESPONSIVE: PANTALLAS DE HASTA 700PX
+// RESPONSIVE: PANTALLAS DE HASTA 850PX
 
-@media (max-width: 700px) {
+@media (max-width: 850px) {
   .categories-hero__container {
     position: relative;
 
@@ -460,5 +481,66 @@
 
   .categories-page__decoration {
     display: none;
+  }
+}
+
+// RESPONSIVE: TABLETS
+
+@media (min-width: 701px) and (max-width: 850px) {
+  .categories-hero__container {
+    width: calc(100% - 3rem);
+    padding-block: 2rem;
+  }
+
+  .categories-hero h1 {
+    font-size: 3.2rem;
+  }
+
+  .categories-hero__description {
+    max-width: 600px;
+    font-size: 1rem;
+    margin-top: 1rem;
+  }
+
+  .categories-hero__benefits {
+    max-width: 600px;
+    margin-top: 1.75rem;
+    gap: 1.5rem;
+  }
+
+  .categories-hero__benefit {
+    gap: 0.65rem;
+  }
+
+  .categories-hero__benefit-icon {
+    width: 50px;
+    height: 50px;
+    flex: 0 0 50px;
+  }
+
+  .categories-hero__benefit-icon svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .categories-hero__benefit p {
+    font-size: 0.85rem;
+  }
+
+  .categories-hero__visual {
+    height: 320px;
+    margin-top: 1.75rem;
+  }
+
+  .categories-hero__image {
+    border-radius: 1.5rem;
+  }
+
+  .categories-hero__note {
+    top: 8px;
+    right: 1.25rem;
+    left: auto;
+
+    width: 145px;
   }
 }
