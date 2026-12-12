@@ -767,6 +767,41 @@
     width: 145px;
   }
 
+    .order-info__layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.85rem;
+  }
+
+  .order-info__list {
+    grid-column: 1;
+    grid-row: 2;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: auto;
+    gap: 0.65rem;
+
+    li:nth-child(n) {
+      grid-area: auto;
+    }
+
+    li {
+      min-height: 48px;
+      padding: 0.5rem;
+      border-radius: 12px;
+
+      font-size: 0.75rem;
+      line-height: 1.4;
+    }
+  }
+
+  .order-info__postit {
+    display: none;
+  }
+
+  .order-info__postit-mobile {
+    display: none;
+  }
+
   .order-message__content {
     grid-template-columns: minmax(0, 1fr);
     justify-items: center;
