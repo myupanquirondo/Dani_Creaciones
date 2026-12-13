@@ -633,13 +633,7 @@
   }
 
   .order-steps-heading__decoration {
-    width: 80px;
-    flex: 0 0 80px;
-  }
-
-  .order-steps-heading__decoration:first-child,
-  .order-steps-heading__decoration:last-child {
-    transform: translateY(-15px);
+    display: none;
   }
 }
 
@@ -978,10 +972,6 @@
     min-width: 0;
 
     --section-title-padding-top: 0;
-  }
-
-  .order-steps-heading__decoration {
-    display: none;
   }
 
   .how-to-order-page__steps,
