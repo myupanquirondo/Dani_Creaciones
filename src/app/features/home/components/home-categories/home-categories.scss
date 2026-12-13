@@ -96,7 +96,22 @@
 }
 
 // TABLETS
+// TABLETS
 @media (max-width: 1000px) {
+  .home-categories__heading {
+    width: calc(100% - 3rem);
+    margin-inline: auto;
+  }
+
+  .home-categories__decoration {
+    display: none;
+  }
+
+  .home-categories__heading app-section-title {
+    width: 100%;
+    max-width: 100%;
+  }
+
   .home-categories__grid {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
