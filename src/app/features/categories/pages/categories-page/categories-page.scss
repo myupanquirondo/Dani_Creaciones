@@ -292,13 +292,7 @@
   }
 
   .categories-page__decoration {
-    width: 80px;
-    flex: 0 0 80px;
-  }
-
-  .categories-page__decoration:first-child,
-  .categories-page__decoration:last-child {
-    transform: translateY(-15px);
+    display: none;
   }
 
 }
@@ -477,10 +471,6 @@
     width: 100%;
 
     --section-title-padding-top: 1rem;
-  }
-
-  .categories-page__decoration {
-    display: none;
   }
 }
 
