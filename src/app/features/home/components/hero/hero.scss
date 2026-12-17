@@ -191,6 +191,12 @@
   }
 }
 
+@media (min-width: 1001px) and (max-width: 1100px) {
+  .hero__image-placeholder {
+    transform: translateX(40px);
+  }
+}
+
 @media (max-width: 1000px) {
   .hero__container {
     grid-template-columns: 1fr 1fr;
