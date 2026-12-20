@@ -7,6 +7,8 @@
       @if (project().coverImage; as coverImage) {
         <img
           [src]="coverImage"
+          [attr.srcset]="coverSrcset()"
+          sizes="auto, (max-width: 600px) 100vw, (max-width: 1000px) 50vw, 25vw"
           [alt]="project().title"
           loading="lazy"
           decoding="async"
