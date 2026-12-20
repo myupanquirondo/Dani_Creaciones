@@ -19,7 +19,7 @@ export class ProjectCard {
       return null;
     }
 
-    return [240, 360, 480, 600, 800]
+    return [240, 360, 480, 600]
       .map(
         (width) =>
           `${image.replace('w_600/', `w_${width}/`)} ${width}w`
