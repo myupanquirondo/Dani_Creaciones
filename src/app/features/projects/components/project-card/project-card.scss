@@ -32,7 +32,7 @@
   }
 
   .project-card__link:hover h3 {
-    color: var(--color-accent);
+    color: var(--color-text-accent);
   }
 }
 
@@ -61,7 +61,7 @@
   margin-bottom: 0.75rem;
   padding: 0.35rem 0.7rem;
 
-  color: var(--color-accent);
+  color: var(--color-text-accent);
   background-color: var(--color-background-pink);
 
   border-radius: var(--radius-pill);
@@ -102,7 +102,7 @@
 
   padding: 1rem;
 
-  color: var(--color-accent);
+  color: var(--color-text-accent);
   background:
     radial-gradient(
       circle at 25% 30%,
